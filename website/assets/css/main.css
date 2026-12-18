@@ -1059,6 +1059,7 @@ section,
 #device-grades {
   padding: 40px 20px;
   max-width: 1400px;
+  margin: 0 auto;
   background: #f9f9f9;
   text-align: center;
 }
@@ -1255,6 +1256,8 @@ section,
 }
 #services {
   padding: 60px 20px;
+  margin: 0 auto;
+  max-width: 1400px;
   background: white;
   overflow: hidden;
 }
@@ -1263,6 +1266,7 @@ section,
   display: flex;
   gap: 40px;
   padding: 20px 0;
+ 
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   -webkit-overflow-scrolling: touch;
@@ -1492,97 +1496,7 @@ section,
 # Qualififcation Section
 --------------------------------------------------------------*/
 /* Qualifications Section */
-.section-container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
-#qualifications {
-  padding: 60px 20px;
-  background: #f8f9fa;
-}
 
-.qualifications-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 30px;
-  max-width: 1000px;
-  margin: 0 auto;
-}
-
-.skills-card, .certs-card {
-  background: white;
-  border-radius: 12px;
-  padding: 30px;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-}
-
-/* Progress Bars */
-.skill-progress {
-  margin-bottom: 20px;
-}
-.skill-progress label {
-  display: flex;
-  justify-content: space-between;
-  margin-bottom: 8px;
-  font-weight: 500;
-}
-.progress-bar {
-  height: 10px;
-  background: #e9ecef;
-  border-radius: 5px;
-  overflow: hidden;
-}
-.progress {
-  height: 100%;
-  border-radius: 5px;
-  transition: width 1s ease-in-out;
-}
-.html { background:gray }
-.css { background: #264de4; }
-.csharp { background:gray }
-.python { background: gray; }
-.webdev { background:#264de4; }
-.javascr{background:  #264de4; }
-
-/* Certifications List */
-.section-container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
-.cert-list {
-  list-style: none;
-  padding: 0;
-}
-.cert-list li {
-  display: flex;
-  gap: 15px;
-  align-items: center;
-  padding: 15px 0;
-  border-bottom: 1px solid #eee;
-}
-.cert-list li:last-child {
-  border-bottom: none;
-}
-.cert-list i {
-  font-size: 1.5rem;
-  color: #007BFF;
-}
-.cert-list strong {
-  display: block;
-  margin-bottom: 5px;
-}
-.cert-list small {
-  color: #666;
-  font-size: 0.9rem;
-}
-
-/* Animation on load */
-@keyframes loadProgress {
-  from { width: 0; }
-  to { width: attr(data-percent); }
-}
 /*--------------------------------------------------------------
 # Products Section
 --------------------------------------------------------------*/
