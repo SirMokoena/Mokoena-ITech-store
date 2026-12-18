@@ -1,0 +1,12 @@
+h1{
+    text-align: center;
+    text-decoration: none;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 5px;
+    align-items: center;
+}
+p{
+    font-size: large;
+}

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Device Grading System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <title>Device Grading System</title>
+    <style>
+/* Main container styles */
+#device-grades {
+    margin: 40px 0;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+.grades-container-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Image container styles (now on the right) */
+.grade-image-container {
+    flex: 1;
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    background: #f5f5f7;
+    padding: 20px;
+    border-radius: 12px;
+    order: 2; /* Ensures it appears on the right */
+}
+
+.grade-image {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* Content container styles */
+.grades-content {
+    flex: 1;
+    order: 1; /* Ensures content appears on the left */
+}
+
+.grades-title {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.grades-description {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* Grade cards styles */
+.grades-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.grade-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.grade-card h3 {
+    margin-top: 0;
+    color: #333;
+    font-size: 20px;
+}
+
+.grade-card p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.availability {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.learn-more {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.learn-more:hover {
+    text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .grades-container-wrapper {
+        flex-direction: column;
+    }
+    
+    .grade-image-container {
+        order: 1; /* Image moves to top on mobile */
+        margin-bottom: 20px;
+    }
+    
+    .grades-content {
+        order: 2; /* Content moves below image on mobile */
+    }
+}
+    </style>
+
+<body>
+ 
+  <body>
+    <section id="device-grades">
+      <div class="grades-container-wrapper">
+          <div class="grades-content">
+              <h2 class="grades-title">Our Device Grading System</h2>
+              <p class="grades-description">We categorize pre-owned devices into four quality tiers for transparency:</p>
+              
+              <div class="grades-container">
+                  <!-- Fair -->
+                  <div class="grade-card">
+                      <h3><i class="fas fa-check-circle"></i> Fair</h3>
+                      <p>Most affordable option with visible wear. May have scratches/dents on body and screen.</p>
+                      <p class="availability"><i class="fas fa-store"></i> In Store Only</p>
+                  </div>
+                  
+                  <!-- Good -->
+                  <div class="grade-card">
+                      <h3><i class="fas fa-check-circle"></i> Good</h3>
+                      <p>Noticeable markings on body and screen. Fully functional.</p>
+                      <a href="/web/good.html" class="learn-more">Learn More <i class="fas fa-chevron-right"></i></a>
+                  </div>
+                  
+                  <!-- Better -->
+                  <div class="grade-card">
+                      <h3><i class="fas fa-check-circle"></i> Better</h3>
+                      <p>Light visible markings. Excellent working condition.</p>
+                      <a href="/better.html" class="learn-more">Learn More <i class="fas fa-chevron-right"></i></a>
+                  </div>
+                  
+                  <!-- Best -->
+                  <div class="grade-card">
+                      <h3><i class="fas fa-check-circle"></i> Best</h3>
+                      <p>Highest quality pre-owned. Minimal to no markings, scratch-free screen.</p>
+                      <a href="/best.html" class="learn-more">Learn More <i class="fas fa-chevron-right"></i></a>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Image on the right side -->
+          <div class="grade-image-container">
+              <img src="/web/assets/iphones/iphones/Back_iPhone_14_Pro.webp" alt="Device quality grades comparison" class="grade-image">
+          </div>
+      </div>
+  </section>
+  </body>
+  </html>
+</body>
+</html>
