@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Great Grading</title>
+    <style>
+        /* CSS Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            padding: 2rem;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .grading-system {
+            max-width: 600px;
+            width: 100%;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .header h1 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+            font-size: 2.3rem;
+        }
+
+        .header p {
+            color: #7f8c8d;
+            font-size: 1.1rem;
+        }
+
+        /* Cards Container */
+        .grades-container {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        /* Card Styles */
+        .grade-card {
+            width: 100%;
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            border-top: 6px solid;
+        }
+
+        /* Tier Colors */
+        .best {
+            border-color: #f39c12;
+            box-shadow: 0 10px 30px rgba(243, 156, 18, 0.2);
+        }
+
+        .grade-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .best:hover {
+            box-shadow: 0 15px 35px rgba(243, 156, 18, 0.25);
+        }
+
+        /* Layout: text on the left, video on the right */
+        .grade-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+
+        .grade-text {
+            flex: 1 1 55%;
+            min-width: 0;
+        }
+
+        /* Card Content */
+        .grade-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .best .grade-title {
+            color: #f39c12;
+        }
+
+        .grade-description {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .grade-features {
+            list-style-type: none;
+            margin-bottom: 2rem;
+        }
+
+        .grade-features li {
+            padding: 0.7rem 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+
+        .grade-features li:last-child {
+            border-bottom: none;
+        }
+
+        /* Tier Icons */
+        .best .grade-features li::before {
+            content: "★";
+            color: #f39c12;
+            margin-right: 0.7rem;
+            font-size: 1.2em;
+        }
+
+        /* Action Buttons */
+        .grade-link {
+            display: block;
+            text-align: center;
+            padding: 0.9rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            font-size: 1.1rem;
+        }
+
+        .best .grade-link {
+            background-color: #f39c12;
+            color: white;
+        }
+
+        .best .grade-link:hover {
+            background-color: #e67e22;
+        }
+
+        /* Video on the right side */
+        .video-container {
+            flex: 1 1 45%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .video-container video {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+            display: block;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 700px) {
+            body {
+                padding: 1.5rem;
+            }
+
+            .grade-card {
+                padding: 1.5rem;
+            }
+
+            .grade-title {
+                font-size: 1.6rem;
+            }
+
+            /* Stack text and video on small screens */
+            .grade-content {
+                flex-direction: column;
+            }
+
+            .grade-text,
+            .video-container {
+                flex: 1 1 auto;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Better Tier (Middle) -->
+    <div class="grade-card better">
+        <div class="grade-content">
+            <!-- Text on the left -->
+            <div class="grade-text">
+                <h2 class="grade-title">Great</h2>
+                <p class="grade-description">
+                    The highest level of achievement, demonstrating exceptional performance that exceeds all expectations and sets new benchmarks.
+                </p>
+                <ul class="grade-features">
+                     <li>Consistently exceeds targets by 25%+</li>
+                        <li>Innovates and improves processes</li>
+                        <li>Zero critical errors or defects</li>
+                        <li>Recognized as an organizational leader</li>
+                        <li>Mentors others to improve</li>
+                </ul>
+            </div>
+
+           
+            </div>
+            
+        </div>
+        
+    </div>
+     <!-- Video on the right -->
+            <div class="video-container">
+                <video width="1020" autoplay muted loop playsinline>
+                    <source src="/bestVid.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+</body>
+</html>
